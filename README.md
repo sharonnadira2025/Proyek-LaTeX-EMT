@@ -46,16 +46,13 @@ Proyek_LaTeX_EMT_25030630073_REVISI/
 
 ## Dokumen Utama
 
-1. [Dokumen proyek (PDF)](https://github.com/sharonnadira2025/Proyek-LaTeX-EMT/blob/main/PDF_25030630073.zip)
+## Dokumen Utama
 
-2. [Naskah LaTeX](https://github.com/sharonnadira2025/Proyek-LaTeX-EMT/blob/main/LaTeX_25030630073.zip)
-
-3. [Materi Markdown](https://github.com/sharonnadira2025/Proyek-LaTeX-EMT/blob/main/Markdown_25030630073.zip)
-
-4. [Notebook EMT](https://github.com/sharonnadira2025/Proyek-LaTeX-EMT/blob/main/EMT_25030630073.zip)
-
-5. [Kumpulan gambar dan grafik](https://github.com/sharonnadira2025/Proyek-LaTeX-EMT/blob/main/Images_25030630073.zip)
-
+1. [Dokumen proyek (PDF)](PDF_25030630073.zip)
+2. [Naskah LaTeX](LaTeX_25030630073.zip)
+3. [Materi Markdown](Markdown_25030630073.zip)
+4. [Notebook EMT](EMT_25030630073.zip)
+5. [Kumpulan gambar dan grafik](Images_25030630073.zip)
 ## Keterangan Visualisasi
 
 Sebagian gambar yang dirujuk oleh notebook EMT tidak tersedia bersama berkas sumber yang diperoleh. Oleh karena itu, visualisasi terkait direkonstruksi berdasarkan perintah dan konteks matematis pada notebook, kemudian disertakan sebagai ilustrasi pendukung. Visualisasi rekonstruksi tersebut bukan tangkapan layar langsung dari aplikasi EMT. Ilustrasi tambahan juga disediakan untuk memperjelas beberapa konsep dan bentuk grafik.

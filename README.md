@@ -43,8 +43,10 @@ Proyek_LaTeX_EMT_25030630073_REVISI/
 ```
 ## Dokumen Utama
 
+## Dokumen Utama
+
 ### 1. Dokumen PDF
-[Unduh Dokumen Proyek (PDF)
+[Unduh Dokumen Proyek (PDF)](main.pdf)
 
 ### 2. Naskah LaTeX
 [Unduh Naskah LaTeX](main.tex)

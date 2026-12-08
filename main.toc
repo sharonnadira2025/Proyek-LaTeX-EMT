@@ -1,0 +1,123 @@
+\contentsline {chapter}{\numberline {1}Pendahuluan dan Pengenalan Cara Kerja EMT}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Pendahuluan dan Pengenalan Cara Kerja EMT}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Komentar (Teks Uraian)}{2}{subsection.1.1.1}%
+\contentsline {section}{\numberline {1.2}Judul}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Sub-Judul}{2}{subsection.1.2.1}%
+\contentsline {section}{\numberline {1.3}Baris Perintah}{2}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Latihan untuk Anda}{3}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Latihan untuk Anda}{4}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Satuan}{4}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Format Tampilan Nilai}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Perintah Multibaris}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Menampilkan Daftar Variabe}{6}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Menampilkan Panduan}{7}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Matriks dan Vektor}{7}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Bilangan Kompleks}{8}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Matematika Simbolik}{9}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Tampilan Matematika Simbolik dengan LaTeX}{12}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Selamat Belajar dan Berlatih!}{12}{section.1.13}%
+\contentsline {section}{\numberline {1.14}Contoh Perintah Tambahan dan Latihan yang Sudah Dilengkapi}{12}{section.1.14}%
+\contentsline {subsection}{\numberline {1.14.1}1. Operasi Aritmetika dan Fungsi Matematika}{12}{subsection.1.14.1}%
+\contentsline {subsection}{\numberline {1.14.2}2. Trigonometri}{13}{subsection.1.14.2}%
+\contentsline {subsection}{\numberline {1.14.3}3. Vektor dan Matriks}{13}{subsection.1.14.3}%
+\contentsline {subsection}{\numberline {1.14.4}4. Bilangan Kompleks}{14}{subsection.1.14.4}%
+\contentsline {subsection}{\numberline {1.14.5}5. Persamaan dan Faktorisasi Simbolik}{14}{subsection.1.14.5}%
+\contentsline {subsection}{\numberline {1.14.6}6. Turunan dan Integral}{14}{subsection.1.14.6}%
+\contentsline {subsection}{\numberline {1.14.7}7. Substitusi Nilai pada Ekspresi Simbolik}{14}{subsection.1.14.7}%
+\contentsline {subsection}{\numberline {1.14.8}8. Grafik Fungsi Dua Dimensi}{15}{subsection.1.14.8}%
+\contentsline {subsection}{\numberline {1.14.9}9. Latihan Mandiri}{15}{subsection.1.14.9}%
+\contentsline {section}{\numberline {1.15}Akhir Dokumen}{15}{section.1.15}%
+\contentsline {chapter}{\numberline {2}EMT untuk Perhitungan Aljabar}{17}{chapter.2}%
+\contentsline {section}{\numberline {2.1}EMT untuk Perhitungan Aljabar}{17}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Contoh pertama}{17}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}The Command Line}{18}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Basic Syntax}{20}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Real Numbers}{22}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {2.1.5}Strings}{22}{subsection.2.1.5}%
+\contentsline {subsection}{\numberline {2.1.6}Boolean Values}{24}{subsection.2.1.6}%
+\contentsline {subsection}{\numberline {2.1.7}Output Formats}{25}{subsection.2.1.7}%
+\contentsline {section}{\numberline {2.2}Expressions}{27}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Symbolic Mathematics}{29}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Functions}{33}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Default Parameters}{34}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.5}Solving Expressions}{37}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Menyelesaikan Pertidaksamaan}{39}{section.2.6}%
+\contentsline {section}{\numberline {2.7}The Matrix Language}{40}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Other Matrix Functions (Building Matrix)}{45}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Vectorization}{49}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Sub-Matrices and Matrix-Elements}{54}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Sorting and Shuffling}{57}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Linear Algebra}{58}{section.2.12}%
+\contentsline {section}{\numberline {2.13}Symbolic Matrices}{59}{section.2.13}%
+\contentsline {section}{\numberline {2.14}Numerical Values in symbolic Expressions}{61}{section.2.14}%
+\contentsline {section}{\numberline {2.15}Demo - Interest Rates}{62}{section.2.15}%
+\contentsline {section}{\numberline {2.16}Solving Equations}{64}{section.2.16}%
+\contentsline {subsection}{\numberline {2.16.1}Symbolic Solutions to the Interest Rate Problem}{66}{subsection.2.16.1}%
+\contentsline {chapter}{\numberline {3}Menggambar Grafik 2D dengan EMT}{69}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Menggambar Grafik 2D dengan EMT}{69}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}BasicÂ Plots}{69}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}PlotÂ Aspect}{70}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}2D Plots in Euler}{71}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Plot Ekspresi atau Variabel}{71}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Functions in one Parameter}{87}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Menggambar Beberapa Kurva pada bidang koordinat yang sama}{95}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Text Labels}{106}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}LaTeX}{112}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}User Interaction}{113}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {3.5.4}StylesÂ ofÂ 2DÂ Plots}{115}{subsection.3.5.4}%
+\contentsline {section}{\numberline {3.6}Plotting 2D Data}{118}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Menggambar Daerah Yang Dibatasi Kurva}{119}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Grafik Fungsi Parametrik}{122}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Menggambar Grafik Bilangan Kompleks}{123}{section.3.9}%
+\contentsline {section}{\numberline {3.10}StatisticalÂ Plots}{124}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Implicit Functions}{128}{section.3.11}%
+\contentsline {section}{\numberline {3.12}LogarithmicÂ Plots}{133}{section.3.12}%
+\contentsline {section}{\numberline {3.13}Rujukan Lengkap Fungsi plot2d()}{134}{section.3.13}%
+\contentsline {section}{\numberline {3.14}Materi Teori dan Contoh Tambahan}{136}{section.3.14}%
+\contentsline {section}{\numberline {3.15}Contoh Aljabar: Fungsi Kuadrat}{136}{section.3.15}%
+\contentsline {section}{\numberline {3.16}Contoh Aljabar: Fungsi Rasional}{137}{section.3.16}%
+\contentsline {section}{\numberline {3.17}Contoh Eksponensial dan Logaritma}{137}{section.3.17}%
+\contentsline {section}{\numberline {3.18}Contoh Trigonometri}{137}{section.3.18}%
+\contentsline {section}{\numberline {3.19}Contoh Kalkulus: Turunan}{137}{section.3.19}%
+\contentsline {section}{\numberline {3.20}Contoh Kalkulus: Integral}{138}{section.3.20}%
+\contentsline {section}{\numberline {3.21}Contoh Kurva Parametrik}{139}{section.3.21}%
+\contentsline {section}{\numberline {3.22}Contoh Kurva Implisit}{139}{section.3.22}%
+\contentsline {section}{\numberline {3.23}Petunjuk Praktik dan Pemeriksaan}{140}{section.3.23}%
+\contentsline {chapter}{\numberline {4}Menggambar Grafik 3D dengan EMT}{141}{chapter.4}%
+\contentsline {section}{\numberline {4.1}MATERI PRAKTIKUM}{141}{section.4.1}%
+\contentsline {section}{\numberline {4.2}MENGGAMBAR GRAFIK TIGA DIMENSI (3D)}{141}{section.4.2}%
+\contentsline {section}{\numberline {4.3}MENGGUNAKAN EULER MATH TOOLBOX}{141}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Kalkulus dengan EMT}{165}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kalkulus dengan EMT}{165}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Mendefinisikan Fungsi}{165}{subsection.5.1.1}%
+\contentsline {section}{\numberline {5.2}Latihan}{168}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Menghitung Limit}{168}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Latihan}{170}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Turunan Fungsi}{171}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Latihan}{174}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Integral}{174}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Aplikasi Integral Tentu}{177}{section.5.8}%
+\contentsline {subsection}{\numberline {5.8.1}Panjang Kurva}{178}{subsection.5.8.1}%
+\contentsline {subsection}{\numberline {5.8.2}Koordinat Kartesius}{179}{subsection.5.8.2}%
+\contentsline {subsection}{\numberline {5.8.3}Sikloid}{181}{subsection.5.8.3}%
+\contentsline {subsection}{\numberline {5.8.4}Kurvatur (Kelengkungan) Kurva}{183}{subsection.5.8.4}%
+\contentsline {subsection}{\numberline {5.8.5}Definisi Kurvatur dengan Fungsi Parametrik Panjang Kurva}{183}{subsection.5.8.5}%
+\contentsline {section}{\numberline {5.9}Latihan}{188}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Barisan dan Deret}{189}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Iterasi dan Barisan}{189}{section.5.11}%
+\contentsline {section}{\numberline {5.12}Spiral Theodorus}{192}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Kekonvergenan}{193}{section.5.13}%
+\contentsline {section}{\numberline {5.14}Iterasi menggunakan Loop yang ditulis Langsung}{196}{section.5.14}%
+\contentsline {section}{\numberline {5.15}Iterasi di dalam Fungsi}{196}{section.5.15}%
+\contentsline {section}{\numberline {5.16}Iterasi Simbolik}{198}{section.5.16}%
+\contentsline {section}{\numberline {5.17}Tabel Fungsi}{199}{section.5.17}%
+\contentsline {section}{\numberline {5.18}Deret Taylor}{200}{section.5.18}%
+\contentsline {section}{\numberline {5.19}Fungsi dan Komposisi Fungsi: Contoh Tambahan}{200}{section.5.19}%
+\contentsline {section}{\numberline {5.20}Limit Fungsi: Limit Satu Sisi dan Kontinuitas}{201}{section.5.20}%
+\contentsline {section}{\numberline {5.21}Turunan Fungsi: Aturan dan Aplikasi}{202}{section.5.21}%
+\contentsline {section}{\numberline {5.22}Integral Tak Tentu}{203}{section.5.22}%
+\contentsline {section}{\numberline {5.23}Integral Tentu dan Aplikasinya}{204}{section.5.23}%
+\contentsline {section}{\numberline {5.24}Barisan dan Deret: Definisi, Limit, dan Kekonvergenan}{204}{section.5.24}%
+\contentsline {section}{\numberline {5.25}Fungsi Multivariabel}{206}{section.5.25}%
+\contentsline {section}{\numberline {5.26}Latihan Akhir}{207}{section.5.26}%
+\contentsline {chapter}{Lampiran Ilustrasi Tambahan}{209}{chapter*.2}%

@@ -1,0 +1,2592 @@
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2026.2.6)  8 DEC 2026 12:42
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/bk12.clo
+File: bk12.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count192
+\c@chapter=\count193
+\c@section=\count194
+\c@subsection=\count195
+\c@subsubsection=\count196
+\c@paragraph=\count197
+\c@subparagraph=\count198
+\c@figure=\count199
+\c@table=\count266
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count267
+\Gm@cntv=\count268
+\c@Gm@tempcnt=\count269
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks18
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2024-05-08 L3 backend support: XeTeX
+\g__graphics_track_int=\count270
+\l__pdf_internal_box=\box52
+\g__pdf_backend_annotation_int=\count271
+\g__pdf_backend_link_int=\count272
+))
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count273
+\l__fontspec_language_int=\count274
+\l__fontspec_strnum_int=\count275
+\l__fontspec_tmp_int=\count276
+\l__fontspec_tmpa_int=\count277
+\l__fontspec_tmpb_int=\count278
+\l__fontspec_tmpc_int=\count279
+\l__fontspec_em_int=\count280
+\l__fontspec_emdef_int=\count281
+\l__fontspec_strong_int=\count282
+\l__fontspec_strongdef_int=\count283
+\l__fontspec_tmpa_dim=\dimen150
+\l__fontspec_tmpb_dim=\dimen151
+\l__fontspec_tmpc_dim=\dimen152
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+
+Package fontspec Info: 
+(fontspec)             Font family 'NotoSerif(0)' created for font 'Noto
+(fontspec)             Serif' with options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Noto
+(fontspec)             Serif/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Noto
+(fontspec)             Serif/OT:script=latn;language=dflt;+smcp;mapping=tex-tex
+t;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Noto
+(fontspec)             Serif/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Noto
+(fontspec)             Serif/B/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Noto
+(fontspec)             Serif/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Noto
+(fontspec)             Serif/I/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Noto
+(fontspec)             Serif/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Noto
+(fontspec)             Serif/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
+text;"
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen153
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen154
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count284
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count285
+\leftroot@=\count286
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count287
+\DOTSCASE@=\count288
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen155
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count289
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count290
+\dotsspace@=\muskip17
+\c@parentequation=\count291
+\dspbrk@lvl=\count292
+\tag@help=\toks20
+\row@=\count293
+\column@=\count294
+\maxfields@=\count295
+\andhelp@=\toks21
+\eqnshift@=\dimen156
+\alignsep@=\dimen157
+\tagshift@=\dimen158
+\tagwidth@=\dimen159
+\totwidth@=\dimen160
+\lineht@=\dimen161
+\@envbody=\toks22
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2022/09/22 v5.0n Graphics/color driver for xetex
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fvextra/fvextra.sty
+Package: fvextra 2025/03/04 v1.12.0 fvextra - extensions and patches for fancyv
+rb
+
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count296
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+Package: fancyvrb 2024/01/20 4.5c verbatim text (tvz,hv)
+\FV@CodeLineNo=\count297
+\FV@InFile=\read2
+\FV@TabBox=\box55
+\c@FancyVerbLine=\count298
+\FV@StepNumber=\count299
+\FV@OutFile=\write3
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/upquote/upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+))
+(/usr/share/texlive/texmf-dist/tex/latex/lineno/lineno.sty
+Package: lineno 2025/01/29 line numbers on paragraphs v5.4
+
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+\linenopenalty=\count300
+\output=\toks24
+\linenoprevgraf=\count301
+\linenumbersep=\dimen162
+\linenumberwidth=\dimen163
+\c@linenumber=\count302
+\c@pagewiselinenumber=\count303
+\c@LN@truepage=\count304
+\c@internallinenumber=\count305
+\c@internallinenumbers=\count306
+\quotelinenumbersep=\dimen164
+\bframerule=\dimen165
+\bframesep=\dimen166
+\bframebox=\box56
+\@LN@amsmath@ams@eqpen=\count307
+LaTeX Info: Redefining \\ on input line 3187.
+)
+\c@FancyVerbWriteLine=\count308
+\c@FancyVerbBufferLine=\count309
+\c@FV@TrueTabGroupLevel=\count310
+\c@FV@TrueTabCounter=\count311
+\FV@TabBox@Group=\box57
+\FV@bgcolorstructbox=\box58
+\FV@TmpLength=\skip54
+\c@FV@HighlightLinesStart=\count312
+\c@FV@HighlightLinesStop=\count313
+\FV@LoopCount=\count314
+\FV@NCharsBox=\box59
+\FV@BreakIndent=\dimen167
+\FV@BreakIndentNChars=\count315
+\FV@BreakSymbolSepLeft=\dimen168
+\FV@BreakSymbolSepLeftNChars=\count316
+\FV@BreakSymbolSepRight=\dimen169
+\FV@BreakSymbolSepRightNChars=\count317
+\FV@BreakSymbolIndentLeft=\dimen170
+\FV@BreakSymbolIndentLeftNChars=\count318
+\FV@BreakSymbolIndentRight=\dimen171
+\FV@BreakSymbolIndentRightNChars=\count319
+\c@FancyVerbLineBreakLast=\count320
+\FV@LineBox=\box60
+\FV@LineIndentBox=\box61
+\c@FV@BreakBufferDepth=\count321
+\FV@LineWidth=\dimen172
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count322
+)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen173
+\Hy@linkcounter=\count323
+\Hy@pagecounter=\count324
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count325
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count326
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen174
+
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count327
+\Field@Width=\dimen175
+\Fld@charsize=\dimen176
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count328
+\c@Item=\count329
+\c@Hfootnote=\count330
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2024-11-05 v7.01l Hyperref driver for XeTeX
+\pdfm@box=\box62
+\c@Hy@AnnotLevel=\count331
+\HyField@AnnotCount=\count332
+\Fld@listcount=\count333
+\c@bookmark@seq@number=\count334
+
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip55
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+)
+\Gin@req@height=\dimen177
+\Gin@req@width=\dimen178
+)
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count335
+\float@exts=\toks25
+\float@box=\box63
+\@float@everytoks=\toks26
+\@floatcapt=\box64
+) (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 23.
+LaTeX Font Info:    ... okay on input line 23.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-33.0119pt
+* \headheight=12.0pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=88.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 23.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 23.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 23.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 23.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 23.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 23.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 23.
+LaTeX Font Info:    Redeclaring math accent \check on input line 23.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 23.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 23.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 23.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 23.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 23.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 23.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/NotoSerif(0)/m/n on input line 23.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 23.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/NotoSerif(0)/m/n on input line 23.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/NotoSerif(0)/m/n --> TU/NotoSerif(0)/m/n on input li
+ne 23.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/NotoSerif(0)/m/it on input line 23.
+
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/NotoSerif(0)/b/n on input line 23.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 23.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 23.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/NotoSerif(0)/m/n --> TU/NotoSerif(0)/b/n on input li
+ne 23.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/NotoSerif(0)/b/it on input line 23
+.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 23.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 23.
+Package hyperref Info: Link coloring OFF on input line 23.
+(./main.out) (./main.out)
+\@outlinefile=\write4
+\openout4 = `main.out'.
+
+LaTeX Font Info:    Trying to load font information for U+msa on input line 28.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 28.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+
+[1
+
+
+
+]
+
+LaTeX Font Info:    Font shape `TU/NotoSerif(0)/m/sl' in size <12> not availabl
+e
+(Font)              Font shape `TU/NotoSerif(0)/m/it' tried instead on input li
+ne 29.
+[2
+
+] (./main.toc
+Underfull \vbox (badness 3579) has occurred while \output is active []
+
+
+
+[3]
+
+[4]
+Overfull \hbox (1.52397pt too wide) detected at line 64
+ []\TU/NotoSerif(0)/m/n/12 106
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 65
+ []\TU/NotoSerif(0)/m/n/12 112
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 66
+ []\TU/NotoSerif(0)/m/n/12 113
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 67
+ []\TU/NotoSerif(0)/m/n/12 115
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 68
+ []\TU/NotoSerif(0)/m/n/12 118
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 69
+ []\TU/NotoSerif(0)/m/n/12 119
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 70
+ []\TU/NotoSerif(0)/m/n/12 122
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 71
+ []\TU/NotoSerif(0)/m/n/12 123
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 72
+ []\TU/NotoSerif(0)/m/n/12 124
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 73
+ []\TU/NotoSerif(0)/m/n/12 128
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 74
+ []\TU/NotoSerif(0)/m/n/12 133
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 75
+ []\TU/NotoSerif(0)/m/n/12 134
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 76
+ []\TU/NotoSerif(0)/m/n/12 136
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 77
+ []\TU/NotoSerif(0)/m/n/12 136
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 78
+ []\TU/NotoSerif(0)/m/n/12 137
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 79
+ []\TU/NotoSerif(0)/m/n/12 137
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 80
+ []\TU/NotoSerif(0)/m/n/12 137
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 81
+ []\TU/NotoSerif(0)/m/n/12 137
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 82
+ []\TU/NotoSerif(0)/m/n/12 138
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 83
+ []\TU/NotoSerif(0)/m/n/12 139
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 84
+ []\TU/NotoSerif(0)/m/n/12 139
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 85
+ []\TU/NotoSerif(0)/m/n/12 140
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 87
+ []\TU/NotoSerif(0)/m/n/12 141
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 88
+ []\TU/NotoSerif(0)/m/n/12 141
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 89
+ []\TU/NotoSerif(0)/m/n/12 141
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 91
+ []\TU/NotoSerif(0)/m/n/12 165
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 92
+ []\TU/NotoSerif(0)/m/n/12 165
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 93
+ []\TU/NotoSerif(0)/m/n/12 168
+ []
+
+
+
+[5]
+Overfull \hbox (1.52397pt too wide) detected at line 94
+ []\TU/NotoSerif(0)/m/n/12 168
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 95
+ []\TU/NotoSerif(0)/m/n/12 170
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 96
+ []\TU/NotoSerif(0)/m/n/12 171
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 97
+ []\TU/NotoSerif(0)/m/n/12 174
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 98
+ []\TU/NotoSerif(0)/m/n/12 174
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 99
+ []\TU/NotoSerif(0)/m/n/12 177
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 100
+ []\TU/NotoSerif(0)/m/n/12 178
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 101
+ []\TU/NotoSerif(0)/m/n/12 179
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 102
+ []\TU/NotoSerif(0)/m/n/12 181
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 103
+ []\TU/NotoSerif(0)/m/n/12 183
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 104
+ []\TU/NotoSerif(0)/m/n/12 183
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 105
+ []\TU/NotoSerif(0)/m/n/12 188
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 106
+ []\TU/NotoSerif(0)/m/n/12 189
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 107
+ []\TU/NotoSerif(0)/m/n/12 189
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 108
+ []\TU/NotoSerif(0)/m/n/12 192
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 109
+ []\TU/NotoSerif(0)/m/n/12 193
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 110
+ []\TU/NotoSerif(0)/m/n/12 196
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 111
+ []\TU/NotoSerif(0)/m/n/12 196
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 112
+ []\TU/NotoSerif(0)/m/n/12 198
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 113
+ []\TU/NotoSerif(0)/m/n/12 199
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 114
+ []\TU/NotoSerif(0)/m/n/12 200
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 115
+ []\TU/NotoSerif(0)/m/n/12 200
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 116
+ []\TU/NotoSerif(0)/m/n/12 201
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 117
+ []\TU/NotoSerif(0)/m/n/12 202
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 118
+ []\TU/NotoSerif(0)/m/n/12 203
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 119
+ []\TU/NotoSerif(0)/m/n/12 204
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 120
+ []\TU/NotoSerif(0)/m/n/12 204
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 121
+ []\TU/NotoSerif(0)/m/n/12 206
+ []
+
+
+Overfull \hbox (1.52397pt too wide) detected at line 122
+ []\TU/NotoSerif(0)/m/n/12 207
+ []
+
+)
+\tf@toc=\write5
+\openout5 = `main.toc'.
+
+
+
+[6]
+Chapter 1.
+
+Overfull \hbox (6.47725pt too wide) in paragraph at lines 41--42
+\TU/NotoSerif(0)/m/n/12 hitungan simbolik dan aritmatika tak terbatas. Software
+ ini dikelola oleh sekelom-
+ []
+
+
+Overfull \hbox (6.93887pt too wide) in paragraph at lines 45--46
+\TU/NotoSerif(0)/m/n/12 Notebook aslinya bawaan EMT (dalam bahasa Inggris) dapa
+t dibuka melalui menu
+ []
+
+
+Overfull \hbox (8.93593pt too wide) in paragraph at lines 45--46
+\TU/NotoSerif(0)/m/n/12 File, kemudian pilih ”Open Tutorias and Example”, lalu 
+pilih file ”00 First Steps.en”.
+ []
+
+
+Overfull \hbox (21.21194pt too wide) in paragraph at lines 51--52
+\TU/NotoSerif(0)/m/n/12 (deskriptif), baris-baris perintah, tampilan hasil peri
+ntah (numerik, ekspresi matem-
+ []
+
+
+Overfull \hbox (20.63622pt too wide) in paragraph at lines 53--54
+[]\TU/NotoSerif(0)/m/n/12 Untuk menambah jendela EMT, Anda dapat menekan [F11].
+ EMT akan menampilkan
+ []
+
+
+
+[1
+
+
+]
+Overfull \hbox (1.45891pt too wide) in paragraph at lines 55--56
+[]\TU/NotoSerif(0)/m/n/12 Anda juga dapat menggunakan [Ctrl]+[G] untuk menyembu
+nyikan jendela grafik.
+ []
+
+
+Overfull \hbox (7.13889pt too wide) in paragraph at lines 75--76
+[]\TU/NotoSerif(0)/m/n/12 maxima: ’integrate(x^3,x) = integrate(x^3,x) + C http
+://www.euler-math-toolbox.de
+ []
+
+
+Overfull \hbox (5.27087pt too wide) in paragraph at lines 87--88
+\TU/NotoSerif(0)/m/n/12 Mari kita tunjukkan cara menggunakan EMT sebagai kalkul
+ator yang sangat cang-
+ []
+
+
+
+[2]
+Overfull \hbox (4.98793pt too wide) in paragraph at lines 127--128
+\TU/NotoSerif(0)/m/n/12 mua fungsi matematika sudah tersedia di EMT. Anda dapat
+ melihat daftar lengkap
+ []
+
+
+
+[3]
+Overfull \hbox (2.79887pt too wide) in paragraph at lines 143--144
+\TU/NotoSerif(0)/m/n/12 EMT dapat mengubah unit satuan menjadi sistem standar i
+nternasional (SI). Tam-
+ []
+
+
+Overfull \hbox (59.88124pt too wide) in paragraph at lines 152--153
+[]\TU/NotoSerif(0)/m/n/12 kilometer$:=1000; km$:=kilometer$; cm$:=0.01; mm$:=0.
+001; minute$:=60; min$:=minute$;
+ []
+
+
+Overfull \hbox (29.97456pt too wide) in paragraph at lines 152--153
+\TU/NotoSerif(0)/m/n/12 minutes$:=minute$; hour$:=60*minute$; h$:=hour$; hours$
+:=hour$; day$:=24*hour$;
+ []
+
+
+Overfull \hbox (39.76924pt too wide) in paragraph at lines 152--153
+\TU/NotoSerif(0)/m/n/12 days$:=day$; d$:=day$; year$:=365.2425*day$; years$:=ye
+ar$; y$:=year$; inch$:=0.0254;
+ []
+
+
+Overfull \hbox (14.92924pt too wide) in paragraph at lines 152--153
+\TU/NotoSerif(0)/m/n/12 in$:=inch$; feet$:=12*inch$; foot$:=feet$; ft$:=feet$; 
+yard$:=3*feet$; yards$:=yard$;
+ []
+
+
+Overfull \hbox (29.4039pt too wide) in paragraph at lines 152--153
+\TU/NotoSerif(0)/m/n/12 yd$:=yard$; mile$:=1760*yard$; miles$:=mile$; kg$:=1; s
+ec$:=1; ha$:=10000; Ar$:=100;
+ []
+
+
+
+[4]
+
+[5]
+Overfull \hbox (6.50795pt too wide) in paragraph at lines 231--232
+\TU/NotoSerif(0)/m/n/12 untuk menampilkan variabel lain, dengan menambahkan str
+ing termuat di dalam
+ []
+
+
+
+[6]
+Overfull \hbox (2.77324pt too wide) in paragraph at lines 273--274
+\TU/NotoSerif(0)/m/n/12 form antara 0,0 dan 1,0. Dari panduan untuk ”random” An
+da dapat menampilkan
+ []
+
+
+
+[7]
+
+[8]
+Overfull \hbox (15.80394pt too wide) in paragraph at lines 361--362
+[]\TU/NotoSerif(0)/m/n/12 Pengguna Maxima yang sudah mahir harus memperhatikan 
+bahwa terdapat sedikit
+ []
+
+
+
+[9]
+
+[10]
+Overfull \hbox (4.25415pt too wide) in paragraph at lines 462--462
+[]\TU/NotoSerif(0)/b/n/17.28 Tampilan Matematika Simbolik dengan LaTeX 
+ []
+
+
+Underfull \vbox (badness 1173) has occurred while \output is active []
+
+
+
+[11]
+
+[12]
+
+
+Overfull \hbox (15.706pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 1.14.  CONTOH PERINTAH TAMBAHAN DAN LATIHAN YANG SUDAH
+ DILENGKAPI \TU/NotoSerif(0)/m/n/12 13
+ []
+
+[13]
+Overfull \hbox (2.80525pt too wide) in paragraph at lines 561--562
+\TU/NotoSerif(0)/m/n/12 Awali perintah simbolik dengan tanda &. Contoh berikut 
+mengembangkan, mem-
+ []
+
+
+
+[14]
+
+[15]
+
+[16
+
+]
+Chapter 2.
+
+
+[17]
+
+[18]
+
+[19]
+
+[20]
+Overfull \hbox (146.7919pt too wide) in paragraph at lines 832--833
+[]\TU/NotoSerif(0)/m/n/12 sin,cos,tan,atan,asin,acos,rad,deg log,exp,log10,sqrt
+,logbase bin,logbin,logfac,mod,floor,ceil,round,abs,sign
+ []
+
+
+Overfull \hbox (28.11989pt too wide) in paragraph at lines 832--833
+\TU/NotoSerif(0)/m/n/12 conj,re,im,arg,conj,real,complex beta,betai,gamma,compl
+exgamma,ellrf,ellf,ellrd,elle
+ []
+
+
+
+[21]
+
+[22]
+
+[23]
+
+[24]
+
+[25]
+Overfull \hbox (6.45592pt too wide) in paragraph at lines 1080--1081
+[]\TU/NotoSerif(0)/m/n/12 shortestformat shortformat longformat, longestformat 
+format(length,digits) good-
+ []
+
+
+
+[26]
+
+[27]
+
+[28]
+
+[29]
+
+[30]
+
+[31]
+
+[32]
+
+[33]
+
+[34]
+
+[35]
+
+[36]
+
+[37]
+
+[38]
+
+[39]
+
+[40]
+
+[41]
+
+[42]
+
+[43]
+
+[44]
+
+[45]
+
+[46]
+
+[47]
+
+[48]
+
+[49]
+
+[50]
+
+[51]
+
+[52]
+
+[53]
+Overfull \hbox (0.99998pt too wide) in paragraph at lines 2515--2516
+[]\TU/NotoSerif(0)/m/n/12 To make sure, you get the first row for a 1xn and a m
+xn matrix, specify all columns
+ []
+
+
+
+[54]
+
+[55]
+
+[56]
+
+[57]
+
+[58]
+
+[59]
+
+[60]
+
+[61]
+
+[62]
+
+[63]
+
+[64]
+
+[65]
+
+[66]
+
+[67]
+
+[68]
+Chapter 3.
+
+Overfull \hbox (6.75325pt too wide) in paragraph at lines 3204--3205
+\TU/NotoSerif(0)/m/n/12 Bagian ini memperkenalkan fungsi dasar untuk membuat gr
+afik. There are screen
+ []
+
+
+
+[69
+
+]
+
+[70]
+
+[71]
+File: ../Images/TugasApliKom5-6Sharon25030630073-001.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-001.png>
+
+
+[72]
+File: ../Images/TugasApliKom5-6Sharon25030630073-002.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-002.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-003.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-003.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[73]
+File: ../Images/TugasApliKom5-6Sharon25030630073-004.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-004.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[74]
+File: ../Images/TugasApliKom5-6Sharon25030630073-005.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-005.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[75]
+File: ../Images/TugasApliKom5-6Sharon25030630073-006.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-006.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[76]
+File: ../Images/TugasApliKom5-6Sharon25030630073-007.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-007.png>
+
+
+[77]
+File: ../Images/TugasApliKom5-6Sharon25030630073-008.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-008.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-009.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-009.png>
+
+
+[78]
+File: ../Images/TugasApliKom5-6Sharon25030630073-010.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-010.png>
+
+
+[79]
+File: ../Images/TugasApliKom5-6Sharon25030630073-011.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-011.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-012.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-012.png>
+
+Underfull \vbox (badness 2865) has occurred while \output is active []
+
+
+
+[80]
+File: ../Images/TugasApliKom5-6Sharon25030630073-013.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-013.png>
+
+
+[81]
+File: ../Images/TugasApliKom5-6Sharon25030630073-014.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-014.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-015.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-015.png>
+
+Underfull \vbox (badness 3148) has occurred while \output is active []
+
+
+
+[82]
+File: ../Images/TugasApliKom5-6Sharon25030630073-016.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-016.png>
+
+
+[83]
+File: ../Images/TugasApliKom5-6Sharon25030630073-017.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-017.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-018.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-018.png>
+
+Underfull \vbox (badness 5431) has occurred while \output is active []
+
+
+
+[84]
+File: ../Images/TugasApliKom5-6Sharon25030630073-019.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-019.png>
+
+
+[85]
+File: ../Images/TugasApliKom5-6Sharon25030630073-020.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-020.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-021.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-021.png>
+
+Underfull \vbox (badness 5431) has occurred while \output is active []
+
+
+
+[86]
+Overfull \hbox (4.35591pt too wide) in paragraph at lines 3635--3636
+\TU/NotoSerif(0)/m/n/12 Perintah utama untuk menggambar grafik pada bidang koor
+dinat adalah plot2d().
+ []
+
+File: ../Images/TugasApliKom5-6Sharon25030630073-022.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-022.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[87]
+File: ../Images/TugasApliKom5-6Sharon25030630073-023.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-023.png>
+
+
+[88]
+File: ../Images/TugasApliKom5-6Sharon25030630073-024.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-024.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-025.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-025.png>
+
+Underfull \vbox (badness 5431) has occurred while \output is active []
+
+
+
+[89]
+File: ../Images/TugasApliKom5-6Sharon25030630073-026.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-026.png>
+
+
+[90]
+File: ../Images/TugasApliKom5-6Sharon25030630073-027.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-027.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[91]
+File: ../Images/TugasApliKom5-6Sharon25030630073-028.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-028.png>
+
+
+[92]
+File: ../Images/TugasApliKom5-6Sharon25030630073-029.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-029.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-030.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-030.png>
+
+
+[93]
+File: ../Images/TugasApliKom5-6Sharon25030630073-031.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-031.png>
+
+
+[94]
+File: ../Images/TugasApliKom5-6Sharon25030630073-032.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-032.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-033.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-033.png>
+
+
+
+Overfull \hbox (7.26999pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 95
+ []
+
+[95]
+File: ../Images/TugasApliKom5-6Sharon25030630073-034.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-034.png>
+
+
+[96]
+File: ../Images/TugasApliKom5-6Sharon25030630073-035.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-035.png>
+
+
+
+Overfull \hbox (7.26999pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 97
+ []
+
+[97]
+File: ../Images/TugasApliKom5-6Sharon25030630073-036.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-036.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-037.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-037.png>
+
+
+[98]
+File: ../Images/TugasApliKom5-6Sharon25030630073-038.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-038.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Overfull \hbox (7.26999pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 99
+ []
+
+[99]
+File: ../Images/TugasApliKom5-6Sharon25030630073-039.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-039.png>
+
+
+[100]
+File: ../Images/TugasApliKom5-6Sharon25030630073-040.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-040.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-041.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-041.png>
+
+Underfull \vbox (badness 3068) has occurred while \output is active []
+
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 101
+ []
+
+[101]
+
+[102]
+File: ../Images/TugasApliKom5-6Sharon25030630073-042.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-042.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-043.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-043.png>
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 103
+ []
+
+[103]
+File: ../Images/TugasApliKom5-6Sharon25030630073-044.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-044.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[104]
+File: ../Images/TugasApliKom5-6Sharon25030630073-045.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-045.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 105
+ []
+
+[105]
+File: ../Images/TugasApliKom5-6Sharon25030630073-046.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-046.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[106]
+File: ../Images/TugasApliKom5-6Sharon25030630073-047.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-047.png>
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 107
+ []
+
+[107]
+File: ../Images/TugasApliKom5-6Sharon25030630073-048.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-048.png>
+
+
+[108]
+File: ../Images/TugasApliKom5-6Sharon25030630073-049.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-049.png>
+
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4155--4156
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+File: ../Images/TugasApliKom5-6Sharon25030630073-050.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-050.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 109
+ []
+
+[109]
+File: ../Images/TugasApliKom5-6Sharon25030630073-051.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-051.png>
+
+Underfull \vbox (badness 5036) has occurred while \output is active []
+
+
+
+[110]
+File: ../Images/TugasApliKom5-6Sharon25030630073-052.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-052.png>
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 111
+ []
+
+[111]
+
+[112]
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4261--4262
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 113
+ []
+
+[113]
+Overfull \hbox (1.76396pt too wide) in paragraph at lines 4318--4319
+[]\TU/NotoSerif(0)/m/n/12 Then we need names for the parameters, initial values
+ and a nx2 matrix of ranges,
+ []
+
+
+
+[114]
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 115
+ []
+
+[115]
+
+[116]
+
+
+Overfull \hbox (13.978pt too wide) has occurred while \output is active
+\TU/NotoSerif(0)/m/it/12 3.5.  MENGGAMBAR BEBERAPA KURVA PADA BIDANG KOORDINAT 
+YANG SAMA \TU/NotoSerif(0)/m/n/12 117
+ []
+
+[117]
+
+[118]
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4503--4504
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4510--4511
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+
+[119]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4563--4564
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[120]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4603--4604
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4613--4614
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[121]
+
+[122]
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4697--4698
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+
+[123]
+
+[124]
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4757--4758
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4763--4764
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+
+[125]
+Overfull \hbox (1.24521pt too wide) in paragraph at lines 4804--4805
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: data ditampilkan sebagai titik atau
+ garis. Jika garis pendekatan
+ []
+
+
+Overfull \hbox (5.56924pt too wide) in paragraph at lines 4813--4814
+\TU/NotoSerif(0)/m/n/12 yang tidak terdefinisi. The data for bar plots (bar=1) 
+and histograms (histogram=1)
+ []
+
+
+
+[126]
+
+[127]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4889--4890
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4896--4897
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[128]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4902--4903
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4908--4909
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4915--4916
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4921--4922
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4927--4928
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4934--4935
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4940--4941
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4946--4947
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4952--4953
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[129]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4966--4967
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4974--4975
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4980--4981
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 4986--4987
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[130]
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 5006--5007
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+Overfull \hbox (63.56923pt too wide) in paragraph at lines 5018--5019
+[]\TU/NotoSerif(0)/m/n/12 Keterangan hasil: keluaran menunjukkan kurva tingkat 
+atau kontur. Garis menghubungkan
+ []
+
+
+
+[131]
+
+[132]
+
+[133]
+
+[134]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[135]
+Overfull \hbox (2.88391pt too wide) in paragraph at lines 5184--5185
+\TU/NotoSerif(0)/m/n/12 Domain adalah himpunan nilai masukan x yang diperbolehk
+an, sedangkan range
+ []
+
+
+Overfull \hbox (26.85324pt too wide) in paragraph at lines 5186--5187
+[]\TU/NotoSerif(0)/m/n/12 Fungsi kuadrat berbentuk f(x)=ax^2+bx+c dengan a tida
+k sama dengan nol. Grafiknya
+ []
+
+
+Overfull \hbox (11.85323pt too wide) in paragraph at lines 5196--5197
+[]\TU/NotoSerif(0)/m/n/12 Penjelasan hasil: grafik berupa parabola terbuka ke a
+tas. Grafik memotong sumbu-
+ []
+
+
+
+[136]
+
+[137]
+File: ../Images/TugasApliKom5-6Sharon25030630073-053.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-053.png>
+
+Overfull \hbox (3.14793pt too wide) in paragraph at lines 5261--5262
+\TU/NotoSerif(0)/m/n/12 Soal: Gambarkan lingkaran satuan \(x(t)=\cos(t)\), \(y(
+t)=\sin(t)\), untuk \(0\leq t\leq
+ []
+
+
+
+[138]
+File: ../Images/TugasApliKom5-6Sharon25030630073-054.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-054.png>
+File: ../Images/TugasApliKom5-6Sharon25030630073-055.png Graphic file (type bmp
+)
+<../Images/TugasApliKom5-6Sharon25030630073-055.png>
+
+
+[139]
+
+[140]
+Chapter 4.
+
+Overfull \hbox (10.23088pt too wide) in paragraph at lines 5312--5313
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= KATA PEN-
+ []
+
+
+Overfull \hbox (1.3999pt too wide) in paragraph at lines 5314--5315
+[]\TU/NotoSerif(0)/m/n/12 Puji syukur ke hadirat Tuhan Yang Maha Esa karena mat
+eri praktikum Menggam-
+ []
+
+
+Overfull \hbox (6.19324pt too wide) in paragraph at lines 5314--5315
+\TU/NotoSerif(0)/m/n/12 usun. Notebook ini menjadi pendamping pembelajaran deng
+an menyajikan dasar
+ []
+
+
+Overfull \hbox (5.43596pt too wide) in paragraph at lines 5316--5317
+\TU/NotoSerif(0)/m/n/12 kurva ruang, titik-titik data, grafik implisit, serta v
+isualisasi menggunakan Povray.
+ []
+
+
+Overfull \hbox (13.72287pt too wide) in paragraph at lines 5318--5319
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= DAFTAR ISI
+ []
+
+
+Overfull \hbox (9.39384pt too wide) in paragraph at lines 5322--5323
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB I PEN-
+ []
+
+
+Overfull \hbox (17.83487pt too wide) in paragraph at lines 5322--5323
+\TU/NotoSerif(0)/m/n/12 DAHULUAN ==============================================
+============== 
+ []
+
+
+
+[141
+
+]
+Overfull \hbox (25.76183pt too wide) in paragraph at lines 5336--5337
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB II DASAR
+ []
+
+
+Overfull \hbox (49.7008pt too wide) in paragraph at lines 5336--5337
+\TU/NotoSerif(0)/m/n/12 TEORI GRAFIK 3D =======================================
+===================== 
+ []
+
+
+Overfull \hbox (6.53725pt too wide) in paragraph at lines 5350--5351
+[]\TU/NotoSerif(0)/m/n/12 Grafik fungsi z=f(x,y) merupakan himpunan titik (x,y,
+f(x,y)) di ruang. Setiap pasan-
+ []
+
+
+Overfull \hbox (17.85724pt too wide) in paragraph at lines 5358--5359
+[]\TU/NotoSerif(0)/m/n/12 Permukaan implisit dinyatakan oleh persamaan F(x,y,z)
+=0. Berbeda dengan z=f(x,y),
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[142]
+Overfull \hbox (18.20184pt too wide) in paragraph at lines 5364--5365
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB III PEN-
+ []
+
+
+Overfull \hbox (181.46672pt too wide) in paragraph at lines 5364--5365
+\TU/NotoSerif(0)/m/n/12 GENALAN PERINTAH PLOT3D PADA EMT ======================
+====================================== 
+ []
+
+
+Overfull \hbox (36.95323pt too wide) in paragraph at lines 5368--5369
+\TU/NotoSerif(0)/m/n/12 spresi fungsi ditulis sebagai teks. Perintah berikut me
+nggambar permukaan paraboloid
+ []
+
+
+Overfull \hbox (10.27995pt too wide) in paragraph at lines 5378--5379
+[]\TU/NotoSerif(0)/m/n/12 Dua angka pertama menentukan batas x, sedangkan dua a
+ngka berikutnya menen-
+ []
+
+
+Overfull \hbox (3.02397pt too wide) in paragraph at lines 5395--5396
+\TU/NotoSerif(0)/m/n/12 tombol arah, memperbesar atau memperkecil menggunakan t
+ombol + dan -, serta
+ []
+
+
+Overfull \hbox (21.48984pt too wide) in paragraph at lines 5397--5398
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB IV VARI-
+ []
+
+
+Overfull \hbox (94.5808pt too wide) in paragraph at lines 5397--5398
+\TU/NotoSerif(0)/m/n/12 ASI GRAFIK PERMUKAAN ==================================
+========================== 
+ []
+
+
+
+[143]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-001.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-001.png>
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-002.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-002.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[144]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-003.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-003.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[145]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-004.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-004.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[146]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-005.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-005.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[147]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-006.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-006.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[148]
+Overfull \hbox (30.27383pt too wide) in paragraph at lines 5495--5496
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB V GRAFIK
+ []
+
+
+Overfull \hbox (129.11977pt too wide) in paragraph at lines 5495--5496
+\TU/NotoSerif(0)/m/n/12 KONTUR DAN FUNGSI IMPLISIT ============================
+================================ 
+ []
+
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-007.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-007.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[149]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-008.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-008.png>
+
+Overfull \hbox (6.74124pt too wide) in paragraph at lines 5526--5527
+\TU/NotoSerif(0)/m/n/12 akan fitur implicit pada plot3d(). Persamaan x^2+y^2+z^
+2-9=0 merepresentasikan
+ []
+
+
+
+[150]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-009.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-009.png>
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-010.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-010.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[151]
+Overfull \hbox (34.67783pt too wide) in paragraph at lines 5556--5557
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB VI GRAFIK
+ []
+
+
+Overfull \hbox (142.27177pt too wide) in paragraph at lines 5556--5557
+\TU/NotoSerif(0)/m/n/12 PARAMETRIK DAN KURVA RUANG ============================
+================================ 
+ []
+
+
+Overfull \hbox (21.28123pt too wide) in paragraph at lines 5560--5561
+\TU/NotoSerif(0)/m/n/12 tung pada dua parameter. Bola satuan menggunakan: x=cos
+(s)*cos(t), y=cos(s)*sin(t),
+ []
+
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-011.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-011.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[152]
+Overfull \hbox (46.54688pt too wide) in paragraph at lines 5580--5581
+\TU/NotoSerif(0)/m/n/12 nakan jari-jari utama R dan jari-jari tabung r: x=(R+r*
+cos(v))*cos(u) y=(R+r*cos(v))*sin(u)
+ []
+
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-012.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-012.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[153]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-013.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-013.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[154]
+Overfull \hbox (39.08183pt too wide) in paragraph at lines 5616--5617
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB VII GRAFIK
+ []
+
+
+Overfull \hbox (57.8968pt too wide) in paragraph at lines 5616--5617
+\TU/NotoSerif(0)/m/n/12 DATA DAN POVRAY =======================================
+===================== 
+ []
+
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-014.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-014.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[155]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-015.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-015.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[156]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-016.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-016.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[157]
+Overfull \hbox (154.31978pt too wide) in paragraph at lines 5683--5684
+\TU/NotoSerif(0)/m/n/12 CONTOH SOAL DAN PENYELESAIAN ==========================
+================================== 
+ []
+
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-017.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-017.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[158]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-018.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-018.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[159]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-019.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-019.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[160]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-020.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-020.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[161]
+File: ../Images/Tugas ApliKom7-8Sharon25030630073-021.png Graphic file (type bm
+p)
+<../Images/Tugas ApliKom7-8Sharon25030630073-021.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[162]
+Overfull \hbox (15.83784pt too wide) in paragraph at lines 5789--5790
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= BAB IX KES-
+ []
+
+
+Overfull \hbox (5.91887pt too wide) in paragraph at lines 5789--5790
+\TU/NotoSerif(0)/m/n/12 IMPULAN ===============================================
+============= 
+ []
+
+
+Overfull \hbox (1.67595pt too wide) in paragraph at lines 5791--5792
+\TU/NotoSerif(0)/m/n/12 plot3d() menyediakan pengaturan rentang, kerapatan grid
+, sudut pandang, skala,
+ []
+
+
+Overfull \hbox (24.48688pt too wide) in paragraph at lines 5795--5796
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= DAFTAR PUS-
+ []
+
+
+
+[163]
+
+[164
+
+]
+Chapter 5.
+
+
+[165]
+
+[166]
+Overfull \hbox (19.45325pt too wide) in paragraph at lines 5929--5930
+\TU/NotoSerif(0)/m/n/12 nilai maupun vektor. Gambar grafik fungsi-fungsi terseb
+ut dan komposisi-komposisi
+ []
+
+
+
+[167]
+Overfull \hbox (1.15327pt too wide) in paragraph at lines 5944--5945
+\TU/NotoSerif(0)/m/n/12 ima, yakni ”limit”. Fungsi ”limit” dapat digunakan untu
+k menghitung limit fungsi
+ []
+
+
+Overfull \hbox (34.0239pt too wide) in paragraph at lines 5953--5954
+[]\TU/NotoSerif(0)/m/n/12 maxima: ’limit((x^3-13*x^2+51*x-63)/(x^3-4*x^2-3*x+18
+),x,3)=limit((x^3-13*x^2+51*x-
+ []
+
+
+
+[168]
+
+[169]
+Overfull \hbox (3.69992pt too wide) in paragraph at lines 6076--6077
+[]\TU/NotoSerif(0)/m/n/12 Berikut adalah contoh-contoh menentukan turunan fungs
+i dengan menggunakan
+ []
+
+
+
+[170]
+Overfull \hbox (0.54794pt too wide) in paragraph at lines 6088--6089
+[]\TU/NotoSerif(0)/m/n/12 Sebagai petunjuk, ekspansikan (x+h)^n dengan mengguna
+kan teorema binomial. 
+ []
+
+
+
+[171]
+
+[172]
+
+[173]
+Overfull \hbox (3.0909pt too wide) in paragraph at lines 6238--6239
+\TU/NotoSerif(0)/m/n/12 EMT dapat digunakan untuk menghitung integral, baik int
+egral tak tentu maupun
+ []
+
+
+Overfull \hbox (1.38794pt too wide) in paragraph at lines 6244--6245
+\TU/NotoSerif(0)/m/n/12 nakan metode numerik (kecuali fungsinya tidak integrabe
+l, kita tidak akan meng-
+ []
+
+
+
+[174]
+
+[175]
+Overfull \hbox (0.61993pt too wide) in paragraph at lines 6326--6327
+[]\TU/NotoSerif(0)/m/n/12 Maxima gagal menghitung integral tentu tersebut secar
+a langsung menggunakan
+ []
+
+
+
+[176]
+
+[177]
+
+[178]
+
+[179]
+Overfull \hbox (1.32924pt too wide) in paragraph at lines 6487--6488
+[]\TU/NotoSerif(0)/m/n/12 Fungsi tersebut juga dapat digunaka untuk menggambar 
+kurvanya. Ingat, bahwa
+ []
+
+
+
+[180]
+Overfull \hbox (3.02394pt too wide) in paragraph at lines 6571--6572
+[]\TU/NotoSerif(0)/m/n/12 Berikut kita plot lintasan tersebut dan beberapa posi
+si lingkaran ketika t=0, t=pi/2,
+ []
+
+
+
+[181]
+File: ../Images/Osculating.png Graphic file (type bmp)
+<../Images/Osculating.png>
+
+
+[182]
+Overfull \hbox (14.5309pt too wide) in paragraph at lines 6624--6625
+\TU/NotoSerif(0)/m/n/12 cip) di titik P didefinisikan melalui lingkaran oskulas
+i (yaitu, lingkaran yang melalui
+ []
+
+
+
+[183]
+Overfull \hbox (39.77986pt too wide) detected at line 6681
+[][]\OML/cmm/m/it/12 :
+ []
+
+
+
+[184]
+Overfull \hbox (6.70662pt too wide) detected at line 6685
+[][]
+ []
+
+
+
+[185]
+
+[186]
+
+[187]
+Overfull \hbox (4.65326pt too wide) in paragraph at lines 6802--6803
+\TU/NotoSerif(0)/m/n/12 - Bukalah buku Kalkulus. - Cari dan pilih beberapa (pal
+ing sedikit 5 fungsi berbeda
+ []
+
+
+Overfull \hbox (1.73723pt too wide) in paragraph at lines 6802--6803
+\TU/NotoSerif(0)/m/n/12 yang menarik (Anda tentukan sendiri), seperti contoh-co
+ntoh tersebut. - Lakukan
+ []
+
+
+
+[188]
+Overfull \hbox (2.7746pt too wide) in paragraph at lines 6828--6829
+\TU/NotoSerif(0)/m/n/12 barisan simbolik; - menggunakan fungsi biasa yang input
+nya vektor atau barisan;
+ []
+
+
+
+[189]
+Overfull \hbox (21.46796pt too wide) in paragraph at lines 6868--6869
+[]\TU/NotoSerif(0)/m/n/12 Contoh berikutnya memperlihatkan bahaya menabung di b
+ank pada masa sekarang!
+ []
+
+
+
+[190]
+Overfull \hbox (7.19995pt too wide) in paragraph at lines 6932--6933
+[]\TU/NotoSerif(0)/m/n/12 Selain menggunakan ekspresi dalam x dan n, kita juga 
+dapat menggunakan fungsi. 
+ []
+
+
+Overfull \hbox (3.22792pt too wide) in paragraph at lines 6948--6949
+[]\TU/NotoSerif(0)/m/n/12 Hasil yang sama juga dapat diperoleh dengan menggunak
+an fungsi perpangkatan
+ []
+
+
+Overfull \hbox (24.64526pt too wide) in paragraph at lines 6948--6949
+\TU/NotoSerif(0)/m/n/12 matriks ”matrixpower()”. Cara ini lebih cepat, karena h
+anya menggunakan perkalian
+ []
+
+
+
+[191]
+Overfull \hbox (5.88792pt too wide) in paragraph at lines 6977--6978
+[]\TU/NotoSerif(0)/m/n/12 Selanjutnya dihubungan titik 0 dengan titik-titik kom
+pleks tersebut menggunakan
+ []
+
+
+Overfull \hbox (0.37595pt too wide) in paragraph at lines 6984--6985
+[]\TU/NotoSerif(0)/m/n/12 Spiral tersebut juga dapat didefinisikan menggunakan 
+fungsi rekursif, yang tidak
+ []
+
+
+
+[192]
+
+[193]
+Overfull \hbox (4.63992pt too wide) in paragraph at lines 7041--7042
+[]\TU/NotoSerif(0)/m/n/12 Jika pada perintah iterate diberikan tambahan paramet
+er n, maka hasil iterasinya
+ []
+
+
+
+[194]
+Overfull \hbox (12.13994pt too wide) in paragraph at lines 7100--7101
+[]\TU/NotoSerif(0)/m/n/12 Iterasi pada interval dapat dilakukan dan stabil, nam
+un tidak menunjukkan bahwa
+ []
+
+
+
+[195]
+
+[196]
+Overfull \hbox (4.44792pt too wide) in paragraph at lines 7230--7231
+[]\TU/NotoSerif(0)/m/n/12 Fungsi plotrgb() menggunakan jendela gambar terkini u
+ntuk menggambar warna
+ []
+
+
+
+[197]
+
+[198]
+
+[199]
+Overfull \hbox (20.82391pt too wide) in paragraph at lines 7350--7351
+[]\TU/NotoSerif(0)/m/n/12 =====================================================
+======= PELENGKAP
+ []
+
+
+Overfull \hbox (249.42778pt too wide) in paragraph at lines 7350--7351
+\TU/NotoSerif(0)/m/n/12 MATERI KALKULUS DENGAN EMT NIM: 25030630073 ===========
+================================================= 
+ []
+
+
+
+[200]
+Overfull \hbox (11.44795pt too wide) in paragraph at lines 7358--7359
+[]\TU/NotoSerif(0)/m/n/12 Contoh fungsi aljabar, trigonometri, eksponensial, lo
+garitma, dan komposisi fungsi. 
+ []
+
+
+Overfull \hbox (31.17995pt too wide) in paragraph at lines 7379--7380
+[]\TU/NotoSerif(0)/m/n/12 Keterangan: fa merupakan fungsi polinom kuadrat, ft m
+erupakan fungsi trigonometri,
+ []
+
+
+
+[201]
+
+[202]
+Overfull \hbox (1.93324pt too wide) in paragraph at lines 7468--7469
+\TU/NotoSerif(0)/m/n/12 Integral tak tentu adalah keluarga antiturunan suatu fu
+ngsi. Jika F’(x)=f(x), maka: 
+ []
+
+
+
+[203]
+Overfull \hbox (1.13223pt too wide) in paragraph at lines 7526--7526
+[]\TU/NotoSerif(0)/b/n/17.28 Barisan dan Deret: Definisi, Limit, dan Kekon-
+ []
+
+
+
+[204]
+Overfull \hbox (4.70924pt too wide) in paragraph at lines 7562--7563
+[]\TU/NotoSerif(0)/m/n/12 Deret harmonik sum(1/n) divergen, sedangkan deret sum
+(1/n^2) konvergen. Suku
+ []
+
+
+
+[205]
+Overfull \hbox (11.05058pt too wide) in paragraph at lines 7634--7635
+\TU/NotoSerif(0)/m/n/12 runannya. 4. Hitung integral tak tentu dan tentu dari f
+ungsi polinom, trigonometri,
+ []
+
+
+
+[206]
+
+[207]
+
+[208
+
+]
+File: ../Images/hati.png Graphic file (type bmp)
+<../Images/hati.png>
+File: ../Images/Spiral_of_Theodorus.png Graphic file (type bmp)
+<../Images/Spiral_of_Theodorus.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[209]
+
+[210] (./main.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 007C2F8DC84305E2672B52EA13133C8B;21910.
+ ) 
+Here is how much of TeX's memory you used:
+ 14973 strings out of 473835
+ 311812 string characters out of 5731947
+ 761649 words of memory out of 5000000
+ 37761 multiletter control sequences out of 15000+600000
+ 567374 words of font info for 105 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 79i,10n,93p,2285b,607s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on main.pdf (216 pages).

@@ -41,18 +41,29 @@ Proyek_LaTeX_EMT_25030630073_REVISI/
 ├── PDF/        # Dokumen PDF hasil penyusunan
 └── README.md   # Dokumentasi utama repositori
 ```
-
 ## Dokumen Utama
 
-## Dokumen Utama
+### 1. Dokumen PDF
+[Unduh Dokumen Proyek (PDF)](main.pdf)
 
-## Dokumen Utama
+### 2. Naskah LaTeX
+[Unduh Naskah LaTeX](main.tex)
 
-1. [Dokumen proyek (PDF)](PDF_25030630073.zip)
-2. [Naskah LaTeX](LaTeX_25030630073.zip)
-3. [Materi Markdown](Markdown_25030630073.zip)
-4. [Notebook EMT](EMT_25030630073.zip)
-5. [Kumpulan gambar dan grafik](Images_25030630073.zip)
+### 3. Materi Markdown
+- [01 Pengenalan EMT](01_Pengenalan_EMT.md)
+- [02 Komputasi Aljabar](02_Komputasi_Aljabar.md)
+- [03 Grafik 2D](03_Grafik_2D.md)
+- [04 Grafik 3D](04_Grafik_3D.md)
+- [05 Kalkulus](05_Kalkulus.md)
+
+### 4. Notebook Euler Math Toolbox (EMT)
+- [Tugas Aplikom 2](TugasAplikom2Sharon25030630073.en)
+- [Tugas Aplikom 3–4](TugasApliKom3-4Sharon25030630073.en)
+- [Tugas Aplikom 5–6](TugasApliKom5-6Sharon25030630073.en)
+- [Tugas Aplikom 7–8](Tugas%20ApliKom7-8Sharon25030630073.en)
+- [Tugas Aplikom 9–10](TugasApliKom9-10Sharon25030630073.en)
+- [Tugas Aplikom 11–12](TugasApliKom11-12Sharon25030630073.en)
+- [Tugas Aplikom 12–13](TugasApliKom12-13Sharon25030630073.en)
 ## Keterangan Visualisasi
 
 Sebagian gambar yang dirujuk oleh notebook EMT tidak tersedia bersama berkas sumber yang diperoleh. Oleh karena itu, visualisasi terkait direkonstruksi berdasarkan perintah dan konteks matematis pada notebook, kemudian disertakan sebagai ilustrasi pendukung. Visualisasi rekonstruksi tersebut bukan tangkapan layar langsung dari aplikasi EMT. Ilustrasi tambahan juga disediakan untuk memperjelas beberapa konsep dan bentuk grafik.
